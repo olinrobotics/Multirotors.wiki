@@ -29,7 +29,7 @@ WaterproofArm12.stl is the stl for the carbon tube to mount connector. This is t
 
 <div id='Mount'/>
 ## Mount
-![Mount](/CAD/MountHex.png)
+![Mount](https://github.com/olinrobotics/Multirotors/blob/master/CAD/MountHex.png)
 <div id='MountHex2.3mm.stl'/>
 ### https://github.com/olinrobotics/Multirotors/blob/master/CAD/MountHex2.3mm.stl
 MountHex2.3mm.stl is the stl for the mount.  Note that the 2.3 mm version means that the embeded hex nuts must be 2.2-2.3 mm.  This build will pause after layer 46 for hex nut embedding.
