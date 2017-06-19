@@ -6,6 +6,7 @@ This wiki contains documentation on the Olin Robotics Lab's fleet of remote-cont
 - [S900](https://www.dji.com/spreading-wings-s900): One of the largest drones in the lab, a folding hexcopter with heavy lifting power and landing gear to provide payload clearance.
 - [Bullfrog](http://www.aquacopters.com/store/p29/Bullfrog-Ready_to_Fly.html): One of the lab's waterproof platforms, a quadcopter with aquatic mission capabilities.
 #### 2. Transmitters
+- [DX18](http://www.spektrumrc.com/Products/Default.aspx?ProdId=SPM18100): Transmitter used for the lab's S900s, as well as some other drones.
 #### 3. Software
 - [Mission Planner](http://ardupilot.org/planner/docs/mission-planner-overview.html): Mission Control and Autonomous Waypoint Planning software used by the lab for Windows ground station software.
 - [QGroundControl](http://qgroundcontrol.com/): Mission Control used by the lab for Ubuntu ground station software.
