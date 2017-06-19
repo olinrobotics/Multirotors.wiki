@@ -14,3 +14,5 @@ Once you have found a solution, create a solution header and describe the proces
 #### 1. Mission Planner displays huge numbers in Quick View <br/>
 Answer: See this video for explanation and fix: [Mission Planner displays big numbers](https://www.youtube.com/watch?v=J5ClTnggZKk)
 ### Error Log:
+
+*This Github page last edited on 6/19/17 by Connor Novak.*
