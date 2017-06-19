@@ -18,4 +18,5 @@ The four modes are: Stabilize, Loiter, Autonomous, and Return to Launch (RTL).
 - Problem: Mission Planner times out while connecting to the drone
   - Make sure you have the correct baud rate, 57600
   - Make sure you have the correct channel for the transmitter. Check by un-plugging and re-plugging.
+
 *This Github page is currently under construction. Last edited on 6/19/17 by Connor Novak.*
