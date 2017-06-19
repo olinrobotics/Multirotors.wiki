@@ -16,8 +16,8 @@ Answer: See this video for explanation and fix: [Mission Planner displays big nu
 
 ### S900 Errors:
 #### 1. The beeping pattern of the flight motors is chaotic.
-Answer: The voltage of the battery isn't high enough. Recharge the battery or replace with a more fully charged battery.
+Answer: The voltage of the battery isn't high enough. Recharge the battery or replace with a more fully charged battery. The beeping should have a period of about a second and all of the motors should beep together.
 
 ### Error Log:
 
-*This Github page last edited on 6/19/17 by Connor Novak.*
+*This Github page last edited by Connor Novak on 06/19/17.*
