@@ -12,4 +12,4 @@ The Iris is the workhorse of the Olin Robotics Lab. This basic platform is used 
 - **Camera Setup**: How to set up a GoPro and a Tarot gimbal on an Iris. ([documentation](https://github.com/olinrobotics/Multirotors/wiki/Iris:-Setting-up-a-GoPro-with-a-Tarot-gimbal))
 
 ### Missions
-- Payload Control: Taking off with, landing with, and controlling a tethered payload. ([documentation](https://github.com/olinrobotics/Multirotors/wiki/Mission:-Payload-Control))
+- **Payload Control**: Taking off with, landing with, and controlling a tethered payload. ([documentation](https://github.com/olinrobotics/Multirotors/wiki/Mission:-Payload-Control))
