@@ -2,17 +2,19 @@
 This wiki contains documentation on the Olin Robotics Lab's fleet of remote-controlled and autonomous drones and their auxiliary support systems and software. If you are having an issue or wish to document a problem, see the [Troubleshooting Page](https://github.com/olinrobotics/Multirotors/wiki/Troubleshooting). If you are looking for other information, see the Table of Contents below.
 ### Table of Contents
 #### 1. Platforms
-- [Iris Quadcopter](https://3dr.com/support/articles/iris/): The lab's workhorse, a basic quadcopter with large opportunity for payload attachment.
-- [S900](https://www.dji.com/spreading-wings-s900): One of the largest drones in the lab, a folding hexcopter with heavy lifting power and landing gear to provide payload clearance.
-- [Bullfrog](http://www.aquacopters.com/store/p29/Bullfrog-Ready_to_Fly.html): One of the lab's waterproof platforms, a quadcopter with aquatic mission capabilities.
+- **Iris Quadcopter**: The lab's workhorse, a basic quadcopter with large opportunity for payload attachment. ([reference](https://3dr.com/support/articles/iris/)) ([documentation](https://github.com/olinrobotics/Multirotors/wiki/Platform:-Iris))
+- **S900**: One of the largest drones in the lab, a folding hexcopter with heavy lifting power and landing gear to provide payload clearance. ([reference](https://www.dji.com/spreading-wings-s900)) ([documentation](https://github.com/olinrobotics/Multirotors/wiki/Platform:-S900))
+- **Bullfrog**: One of the lab's waterproof platforms, a quadcopter with aquatic mission capabilities. ([reference](http://www.aquacopters.com/store/p29/Bullfrog-Ready_to_Fly.html))
+- **HexH2O**: One of the lab's waterproof platforms, a hexcopter with aquatic mission and downward video capabilities,
+ including landing and takeoff on water. ([reference](https://www.quadh2o.com/hexh2o/hexh2o-kit/))
 #### 2. Transmitters
-- [DX18](http://www.spektrumrc.com/Products/Default.aspx?ProdId=SPM18100): Transmitter used for the lab's S900s, as well as some other drones.
+- **DX18**: Transmitter used for the lab's S900s, as well as some other drones. ([reference](http://www.spektrumrc.com/Products/Default.aspx?ProdId=SPM18100)) ([documentation](https://github.com/olinrobotics/Multirotors/wiki/Spectrum-DX18-Transmitter))
 #### 3. Software
-- [Mission Planner](http://ardupilot.org/planner/docs/mission-planner-overview.html): Mission Control and Autonomous Waypoint Planning software used by the lab for Windows ground station software.
-- [QGroundControl](http://qgroundcontrol.com/): Mission Control used by the lab for Ubuntu ground station software.
-- Code: Fully Autonomous control of drone via written code.
+- **Mission Planner**: Mission Control and Autonomous Waypoint Planning software used by the lab for Windows ground station software. ([reference](http://ardupilot.org/planner/docs/mission-planner-overview.html))
+- **QGroundControl**: Mission Control used by the lab for Ubuntu ground station software. ([reference](http://qgroundcontrol.com/))
+- **Code**: Fully Autonomous control of drone via written code. ([documentation](https://github.com/olinrobotics/Multirotors/wiki/Running-Code))
 #### 4. Missions
 - IMPACT-HCP: Front line delivery of supplies to soldiers using a combined drone-autonomous vehicle delivery system
 - SA3: Flying drones swiftly between waypoints while avoiding unexpected obstacles.
 
-*This Github page last edited on 6/19/17 by Connor Novak.*
+*This Github page under construction. Last edited on 6/19/17 by Connor Novak.*
