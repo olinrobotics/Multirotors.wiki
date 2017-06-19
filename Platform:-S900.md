@@ -1,4 +1,4 @@
-* ### Overview
+### Overview
 The S900 is the largest drone currently in operation at the Olin Robotics Lab. The platform is capable of lifting significant payloads and is very stable. S900s have been used for long-tethered payload experimentation, heavy sensor lifting, and high quality camera work.
 
 ### Drones
