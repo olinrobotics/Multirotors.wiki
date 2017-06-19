@@ -1,0 +1,1 @@
+[Mixing](https://github.com/olinrobotics/Multirotors/wiki/Mixing-with-the-DX18)
