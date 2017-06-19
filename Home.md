@@ -10,6 +10,7 @@ This wiki contains documentation on the Olin Robotics Lab's fleet of remote-cont
 #### 3. Software
 - [Mission Planner](http://ardupilot.org/planner/docs/mission-planner-overview.html): Mission Control and Autonomous Waypoint Planning software used by the lab for Windows ground station software.
 - [QGroundControl](http://qgroundcontrol.com/): Mission Control used by the lab for Ubuntu ground station software.
+- Code: Fully Autonomous control of drone via written code.
 #### 4. Missions
 - IMPACT-HCP: Front line delivery of supplies to soldiers using a combined drone-autonomous vehicle delivery system
 - SA3: Flying drones swiftly between waypoints while avoiding unexpected obstacles.
