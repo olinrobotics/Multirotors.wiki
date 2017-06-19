@@ -10,9 +10,14 @@ After you run the test, document the results (e.g. counter variable stayed at 4.
 #### 4. Document a Solution
 Once you have found a solution, create a solution header and describe the process you would take to most efficiently implement the solution if the problem happens again (e.g. replace ESC); Include any speculation as to why the problem took place and why the proposed solution fixes it, if applicable.
 
-### Errors:
+### General Errors:
 #### 1. Mission Planner displays huge numbers in Quick View <br/>
 Answer: See this video for explanation and fix: [Mission Planner displays big numbers](https://www.youtube.com/watch?v=J5ClTnggZKk)
+
+### S900 Errors:
+#### 1. The beeping pattern of the flight motors is chaotic.
+Answer: The voltage of the battery isn't high enough. Recharge the battery or replace with a more fully charged battery.
+
 ### Error Log:
 
 *This Github page last edited on 6/19/17 by Connor Novak.*
