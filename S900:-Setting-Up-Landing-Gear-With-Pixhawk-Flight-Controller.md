@@ -1,6 +1,6 @@
-S900 Ref: http://wiki.dji.com/en/index.php/Spreading_Wings_S900-Setting_up_the_Landing_Gear
+S900 Ref: [link](http://wiki.dji.com/en/index.php/Spreading_Wings_S900-Setting_up_the_Landing_Gear)
 
-Pixhawk Ref: http://ardupilot.org/copter/docs/landing-gear.html
+Pixhawk Ref: [link](http://ardupilot.org/copter/docs/landing-gear.html)
 
 # Setting Up Transmitter
 
