@@ -13,3 +13,5 @@ This wiki contains documentation on the Olin Robotics Lab's fleet of remote-cont
 #### 4. Missions
 - IMPACT-HCP: Front line delivery of supplies to soldiers using a combined drone-autonomous vehicle delivery system
 - SA3: Flying drones swiftly between waypoints while avoiding unexpected obstacles.
+
+*This Github page last edited on 6/19/17 by Connor Novak.*
