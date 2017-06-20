@@ -7,6 +7,7 @@ This wiki contains documentation on the Olin Robotics Lab's fleet of remote-cont
 - **Bullfrog**: One of the lab's waterproof platforms, a quadcopter with aquatic mission capabilities. ([reference](http://www.aquacopters.com/store/p29/Bullfrog-Ready_to_Fly.html))
 - **HexH2O**: One of the lab's waterproof platforms, a hexcopter with aquatic mission and downward video capabilities,
  including landing and takeoff on water. ([reference](https://www.quadh2o.com/hexh2o/hexh2o-kit/))
+- **Flame Wheel ARF**: The lab's most basic 6-armed platform, a barebones hexcopter with large space for electrical development and customization. ([reference](http://www.dji.com/flame-wheel-arf))
 #### 2. Transmitters
 - **DX18**: Transmitter used for the lab's S900s, as well as some other drones. ([reference](http://www.spektrumrc.com/Products/Default.aspx?ProdId=SPM18100)) ([documentation](https://github.com/olinrobotics/Multirotors/wiki/Transmitter:-Spectrum-DX18))
 #### 3. Software
