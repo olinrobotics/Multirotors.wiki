@@ -15,6 +15,6 @@ This wiki contains documentation on the Olin Robotics Lab's fleet of remote-cont
 - **Code**: Fully Autonomous control of drone via written code. ([documentation](https://github.com/olinrobotics/Multirotors/wiki/Running-Code))
 #### 4. Missions
 - IMPACT-HCP: Front line delivery of supplies to soldiers using a combined drone-autonomous vehicle delivery system
-- SA3: Flying drones swiftly between waypoints while avoiding unexpected obstacles.
+- SA3: Flying drones swiftly between waypoints while avoiding unexpected obstacles. ([reference](http://www.ssci.com/2016/11/28/darpa-project-takes-flight-in-medfield/))
 
 *This Github page under construction. Last edited on 6/19/17 by Connor Novak.*
