@@ -8,6 +8,7 @@ This wiki contains documentation on the Olin Robotics Lab's fleet of remote-cont
 - **HexH2O**: One of the lab's waterproof platforms, a hexcopter with aquatic mission and downward video capabilities,
  including landing and takeoff on water. ([reference](https://www.quadh2o.com/hexh2o/hexh2o-kit/))
 - **Flame Wheel ARF**: The lab's most basic 6-armed platform, a barebones hexcopter with large space for electrical development and customization. ([reference](http://www.dji.com/flame-wheel-arf))
+- **Parrot 2.0**: ([reference](https://github.com/olinrobotics/Multirotors/wiki/Parrot-2.0:-Overview))
 #### 2. Transmitters
 - **DX18**: Transmitter used for the lab's S900s, as well as some other drones. ([reference](http://www.spektrumrc.com/Products/Default.aspx?ProdId=SPM18100)) ([documentation](https://github.com/olinrobotics/Multirotors/wiki/Transmitter:-Spectrum-DX18))
 #### 3. Software
