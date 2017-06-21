@@ -1,5 +1,19 @@
 # Overview
-Mixing allows the input of one channel to affect the outputs of any number of other channels
+Mixing allows the input of one channel to affect the outputs of any number of other channels. You can do this by:
+* Mixing one channel to another
+* Mixing a channel to itself
+
+To mix a channel you need to decide the following things:
+* A master and a slave channel
+* If your mix is a Normal or Curve Mix
+* If 
+
+# Assigning a Mix to a Switch
+1. Turn on transmitter
+2. Press scroll wheel to get to function list
+3. Scroll down to Mixing and press scroll wheel to pull up Mixing menu
+4. Select an inhibited P-Mix (inhibited denoted by Inh)
+5. 
 
 # Notes
 * Switch landing gear switch and flight modes switch
