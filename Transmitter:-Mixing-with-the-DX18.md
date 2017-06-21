@@ -18,4 +18,4 @@ To mix a channel you need to decide the following things:
 # Notes
 * Switch landing gear switch and flight modes switch
 
-_Last edited by Sophia Nielsen 6/21/2017_
+_This Github page is under construction. Last edited by Sophia Nielsen 6/21/2017_
