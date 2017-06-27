@@ -26,7 +26,8 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 5. Mount telemetry radio to underside of upper panel right side; attach to pixracer port "
 X. Attach landing gear legs to lower deck (insert image)
 X. Connect telemetry radio to pixracer telemetry 1 port using the following guide:
-|__Pin__|__Signal__|__Volt__|
-|---|---|---|
+| Pin | Signal | Volt |
+|---|------|----|
 |1 (red)|VCC|+5V|
 |2 (blk)|TX (OUT)|+3.3V|
+
