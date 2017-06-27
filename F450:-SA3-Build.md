@@ -32,4 +32,7 @@ X. Connect telemetry radio to pixracer telemetry 1 port using the following guid
 |---|------|----|
 |1 (red)|VCC|+5V|
 |2 (blk)|TX (OUT)|+3.3V|
+|3 (blk)|RX (IN)|+3.3V|
+|4 (blk)|CTS (IN)|+3.3V|
+|5 (blk)|RTS (OUT)|+3.3
 
