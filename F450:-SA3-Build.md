@@ -12,6 +12,7 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 - (1x) AUAV Power Module ([reference](https://store.mrobotics.io/product-p/auav-acsp5-mr.htm))
 - (1X) Wifi Module ([reference](http://www.electrodragon.com/product/esp-01-esp8266-wifi-module/))
 - (4x) 
+- (1x) Dimension Engineering adjustable regulator ([reference](https://www.dimensionengineering.com/datasheets/DE-SWADJ3.pdf))
 
 ## Process
 1. Attach legs to upper deck (insert image)
@@ -62,3 +63,6 @@ __Telemetry to Pixracer Connection Guide__
 |CTS|4|4|green|
 |RTS|5|5|white|
 |GND|6|6|black|
+
+
+_Last edited by Sophia Nielsen on 6/28/2017_
