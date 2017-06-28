@@ -1,5 +1,5 @@
 ## Overview
-As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was tasked with building a second FlameWheel F450 Quadcopter to complement SSCI's then-current platform. The following is documentation of that process.
+As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was tasked with building a second FlameWheel F450 Quadcopter to complement SSCI's then-current platform. The following is documentation of that process. The brushless motors used in the build are too big for the F450 frame, and as such an adapter is necessary.
 
 ## Parts List
 - (1x) FlameWheel ARF F450 Kit ([reference](http://www.dji.com/flame-wheel-arf/feature))
@@ -11,7 +11,10 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 - (1x) GPS & Compass w/ Tower ([reference](https://3dr.com/support/articles/3dr_ublox_gps_with_compass_kit/))
 - (1x) AUAV Power Module ([reference](https://store.mrobotics.io/product-p/auav-acsp5-mr.htm))
 - (1X) Wifi Module ([reference](http://www.electrodragon.com/product/esp-01-esp8266-wifi-module/))
-- (4x) 
+- (4x) Quanum MT4108 Brushless Motors ([reference](https://hobbyking.com/en_us/quanum-mt-series-4108-580kv-brushless-multirotor-motor-built-by-dys.html))
+- (4x) F450-Quanum MT4108 Adapter Plates ([source](https://cad.onshape.com/documents/e622578cd50d6a69b5fbab91/w/e8e767308907cbb41e21636a/e/12283701840ddc220dd376a6))
+- (4x) 6-32 x 1/2 Socket Head Cap Screw ([reference](http://www.rtlfasteners.com/RC/264.html))
+- (4x) H-series Short Threaded Insert ([reference](http://www.tristar-inserts.com/PDF/Tri-Star-Threaded-Inserts.pdf))
 
 ## Process
 1. Attach legs to upper deck (insert image)
@@ -23,9 +26,11 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 - PWM port 3 -> Forward Left
 - PWM port 4 -> Back Right
 4. Mount receiver to underside of upper panel left side; attach to pixracer port "PPM/sBus/DSM" (insert image)
-5. Mount telemetry radio to underside of upper panel right side; attach to pixracer port "
-X. Attach landing gear legs to lower deck (insert image)
-X. Connect telemetry radio to pixracer telemetry 1 port using the following guide:
+5. Assemble motor tips onto motors (insert image)
+6. Using heated insert soldering iron, insert heated inserts into inner four holes of the motor adapter plates (insert image)
+7. Using provided mounting hardware with the motor and the 6-32 x 1/2 screws, mount the motors using the motor adapter plates (insert image)
+8. Mount telemetry radio to underside of upper panel right side; attach to pixracer port "
+9. Connect telemetry radio to pixracer telemetry 1 port using the following guide:
 
 
 | Pin | Signal | Volt |
@@ -36,3 +41,6 @@ X. Connect telemetry radio to pixracer telemetry 1 port using the following guid
 |4 (blk)|CTS (IN)|+3.3V|
 |5 (blk)|RTS (OUT)|+3.3
 
+*This Github Wiki Page Under Construction* <br/>
+*Sophia Nielsen last edited this page on 06/27/17* <br/>
+*Connor Novak last edited this page on 06/27/17*
