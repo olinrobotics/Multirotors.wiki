@@ -41,6 +41,7 @@ __Pixracer Port (Left to right)__
 |6 (blk)|GND|GND|
 
 __Telemetry 915 MHz Radio (top to bottom)__
+
 | Pin | Signal |
 |---|------|
 |1 (red)|VCC|
