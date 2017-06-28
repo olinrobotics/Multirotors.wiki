@@ -13,8 +13,8 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 - (1X) Wifi Module ([reference](http://www.electrodragon.com/product/esp-01-esp8266-wifi-module/))
 - (4x) Quanum MT4108 Brushless Motors ([reference](https://hobbyking.com/en_us/quanum-mt-series-4108-580kv-brushless-multirotor-motor-built-by-dys.html))
 - (4x) F450-Quanum MT4108 Adapter Plates ([source](https://cad.onshape.com/documents/e622578cd50d6a69b5fbab91/w/e8e767308907cbb41e21636a/e/12283701840ddc220dd376a6))
-- (4x) 6-32 x 1/2 Socket Head Cap Screw ([reference](http://www.rtlfasteners.com/RC/264.html))
-- (4x) H-series Short Threaded Insert ([reference](http://www.tristar-inserts.com/PDF/Tri-Star-Threaded-Inserts.pdf))
+- (16x) 6-32 x 1/2 Socket Head Cap Screw ([reference](http://www.rtlfasteners.com/RC/264.html))
+- (16x) H-series Short Threaded Insert ([reference](http://www.tristar-inserts.com/PDF/Tri-Star-Threaded-Inserts.pdf))
 - (1x) Speaker
 - (1x) Reset Button
 
