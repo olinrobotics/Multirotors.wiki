@@ -25,7 +25,9 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 - PWM port 4 -> Back Right
 4. Mount receiver to underside of upper panel left side; attach to pixracer port "PPM/sBus/DSM" (insert image)
 5. Mount telemetry radio to underside of upper panel right side; attach to pixracer port "
+
 X. Attach landing gear legs to lower deck (insert image)
+
 X. Connect telemetry radio to pixracer telemetry 1 port using the following guide (insert image):
 
 
@@ -64,5 +66,39 @@ __Telemetry to Pixracer Connection Guide__
 |RTS|5|5|white|
 |GND|6|6|black|
 
+X. Connect GPS to Pixracer GPS port in a similar manner (using guide below)
+
+__Pixracer Ports (left to right)__
+
+| Pin | Signal |
+|---|------|
+|1 (red)|VCC|
+|2 (blk)|Tx (OUT)|
+|3 (blk)|Rx (IN)|
+|4 (blk)|I2C1 SCL|
+|5 (blk)|I2C1 SDA|
+|6 (blk)|GND|
+
+__3DR GPS Ports (left to right)__
+
+| Pin | Signal |
+|---|------|
+|1 (red)|VCC|
+|2 (blk)|Rx|
+|3 (blk)|Tx|
+|4 (blk)|GND|
+|5 (blk)|SCL|
+|6 (blk)|SDA|
+
+__GPS to Pixracer Connection Guide__
+
+| Signal | GPS | Pixracer | Color |
+|------|---|--------|-----|
+|VCC|1|1|red|
+|Rx|2|3| |
+|Tx|3|2| |
+|GND|4|6|black|
+|SCL|5|4| |
+|SDA|6|5| |
 
 _Last edited by Sophia Nielsen on 6/28/2017_
