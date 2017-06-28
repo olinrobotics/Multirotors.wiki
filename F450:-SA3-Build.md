@@ -17,18 +17,27 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 - (4x) H-series Short Threaded Insert ([reference](http://www.tristar-inserts.com/PDF/Tri-Star-Threaded-Inserts.pdf))
 
 ## Process
-1. Attach legs to upper deck (insert image)
+1. Attach legs to upper deck
 - Red legs in front, White legs in back
-2. Mount pixracer with front facing towards red legs (insert image)
-3. Mount speed controllers and connect to pixracer (insert image)
+![F450 Build Step 1](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step1.JPG)
+2. Mount pixracer with front facing towards red legs
+![F450 Build Step 2](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step2.JPG)
+3. Mount speed controllers and connect to pixracer
 - PWM port 1 -> Forward Right
 - PWM port 2 -> Back Left
 - PWM port 3 -> Forward Left
 - PWM port 4 -> Back Right
-4. Mount receiver to underside of upper panel left side; attach to pixracer port "PPM/sBus/DSM" (insert image)
-5. Assemble motor tips onto motors (insert image)
-6. Using heated insert soldering iron, insert heated inserts into inner four holes of the motor adapter plates (insert image)
-7. Using provided mounting hardware with the motor and the 6-32 x 1/2 screws, mount the motors using the motor adapter plates (insert image)
+![F450 Build Step 3](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step3.JPG)
+4. Mount receiver to underside of upper panel left side; attach to pixracer port "PPM/sBus/DSM"
+![F450 Build Step 4](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step4.JPG)
+5. Assemble motor tips onto motors
+![F450 Build Step 5](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step5.JPG)
+6. Using heated insert soldering iron, insert heated inserts into inner four holes of the motor adapter plates
+![F450 Build Step 6](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step6.JPG)
+7. Using provided mounting hardware with the motor and the 6-32 x 1/2 screws, mount the motors using the motor adapter plates
+![F450 Build Step 7](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step7.JPG)
+8. Connect speaker and button to pixracer port "Switch"
+![F450 Build Step 8](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step8.JPG)
 8. Mount telemetry radio to underside of upper panel right side; attach to pixracer port "
 9. Connect telemetry radio to pixracer telemetry 1 port using the following guide:
 
