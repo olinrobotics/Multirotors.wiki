@@ -8,7 +8,7 @@ This wiki contains documentation on the Olin Robotics Lab's fleet of remote-cont
 - **HexH2O**: One of the lab's waterproof platforms, a hexcopter with aquatic mission and downward video capabilities,
  including landing and takeoff on water. ([reference](https://www.quadh2o.com/hexh2o/hexh2o-kit/))
 - **Flame Wheel ARF F550**: The lab's most basic 6-armed platform, a barebones hexcopter with large space for electrical development and customization. ([reference](http://www.dji.com/flame-wheel-arf/feature))
-- **Flame Wheel ARF F450**: The lab's customize-able 4-armed platform, a barebones quadcopter with large space for electrical development and customization. ([reference](http://www.dji.com/flame-wheel-arf/feature)) ([documentation]())
+- **Flame Wheel ARF F450**: The lab's customize-able 4-armed platform, a barebones quadcopter with large space for electrical development and customization. ([reference](http://www.dji.com/flame-wheel-arf/feature)) ([documentation](https://github.com/olinrobotics/Multirotors/wiki/F450:-Overview))
 - **3DR SOLO**: Easy-to-fly quadcopters used as RC camera platforms due to their RC-controlled gimbals, easy-to-use livestreaming, and permanent loiter mode. ([reference](https://3dr.com/support/solo/))
 - **Parrot 2.0**: Stray drone that flew into the lab one day. Drew said that we could keep it if we fed it and cleaned up its messes. ([reference](https://github.com/olinrobotics/Multirotors/wiki/Parrot-2.0:-Overview))
 #### 2. Transmitters
