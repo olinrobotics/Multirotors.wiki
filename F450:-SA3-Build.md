@@ -41,11 +41,15 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 ![F450 Build Step 6](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step6.JPG)
 7. Using provided mounting hardware with the motor and the 6-32 x 1/2 screws, mount the motors using the motor adapter plates
 ![F450 Build Step 7](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step7.JPG)
-8. Connect speaker and button to pixracer port "Switch"
-![F450 Build Step 8](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step8.JPG)
-8. Mount telemetry radio to underside of upper panel right side; attach to pixracer port "
-9. Connect telemetry radio to pixracer telemetry 1 port using the following guide:
-
+8. Mount lower plate and landing legs
+![F450 Build Step 8]
+9. Solder speed controller power and ground wires to lower plate; solder female bullet plugs to other side
+10. Cut motor cables to 8.5 cm; solder male bullet plugs to wires; plug into speed controller
+11. Use servo tester; run motors, switch cable plugs if the motor isn't running the correct direction
+12. Connect speaker and button to pixracer port "Switch"; Tape both to rear right leg
+![F450 Build Step 9](https://github.com/olinrobotics/Multirotors/blob/master/images/F450_Step8.JPG)
+13. Mount telemetry radio to underside of upper panel right side; attach to pixracer port "Telem 1"
+14. Connect telemetry radio to pixracer telemetry 1 port using the following guide: 
 
 | Pin | Signal | Volt |
 |---|------|----|
@@ -67,18 +71,6 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 -|4 (blk)|CTS|
 -|5 (blk)|RTS|
 -|6 (blk)|GND|
--
--__Telemetry to Pixracer Connection Guide__
--* Color refers to heat shrink tubing
--
--| Signal | Telemetry | Pixracer | Color |
--|------|---------|--------|-----|
--|VCC|1|1|red|
--|Rx|2|3|blue|
--|Tx|3|2|yellow|
--|CTS|4|4|green|
--|RTS|5|5|white|
--|GND|6|6|black|
 -
 -X. Connect GPS to Pixracer GPS port in a similar manner (using guide below)
 -
@@ -103,17 +95,6 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 -|4 (blk)|GND|
 -|5 (blk)|SCL|
 -|6 (blk)|SDA|
--
--__GPS to Pixracer Connection Guide__
--
--| Signal | GPS | Pixracer | Color |
--|------|---|--------|-----|
--|VCC|1|1|red|
--|Rx|2|3| |
--|Tx|3|2| |
--|GND|4|6|black|
--|SCL|5|4| |
--|SDA|6|5| |
 
 *This Github Wiki Page Under Construction* <br/>
 *Sophia Nielsen last edited this page on 06/28/17* <br/>
