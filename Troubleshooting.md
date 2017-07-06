@@ -1,4 +1,4 @@
-### How to Troubleshoot
+## How to Troubleshoot
 There are many methods of troubleshooting, and most people have different processes that they go about when they encounter a problem. The following is a singular method that encourages more explicit testing and documentation of errors and resolutions, as well as the steps taken to solve the problems.
 #### 1. Start a new Error.
 
@@ -19,9 +19,9 @@ Answer: See this video for explanation and fix: [Mission Planner displays big nu
 Answer: The voltage of the battery isn't high enough. Recharge the battery or replace with a more fully charged battery. The beeping should have a period of about a second and all of the motors should beep together.
 
 ## Error Log:
-### Error 1: Castle ESCs not running when throttled on PixRacer. (Eris system)
+#### Error 1: Castle ESCs not running when throttled on PixRacer. (Eris system)
 - Test 1: Hooked up ESC to a separate receiver and transmitter; powered ESC;
 - Result 1: Motor throttled up normally; Problem must be with PixRacer
-- Test 2:
+- Test 2: Read diydrones forum post ([link](http://diydrones.com/forum/topics/castle-creations-esc-wont-calibrate)) about non-calibrating Castle Creations ESC
 
 *Connor Novak last edited this Github page on 07/06/17.* <br/>
