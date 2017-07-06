@@ -10,14 +10,18 @@ After you run the test, document the results (e.g. counter variable stayed at 4.
 #### 4. Document a Solution
 Once you have found a solution, create a solution header and describe the process you would take to most efficiently implement the solution if the problem happens again (e.g. replace ESC); Include any speculation as to why the problem took place and why the proposed solution fixes it, if applicable.
 
-### General Errors:
+## General Errors:
 #### 1. Mission Planner displays huge numbers in Quick View <br/>
 Answer: See this video for explanation and fix: [Mission Planner displays big numbers](https://www.youtube.com/watch?v=J5ClTnggZKk)
 
-### S900 Errors:
+## S900 Errors:
 #### 1. The beeping pattern of the flight motors is chaotic.
 Answer: The voltage of the battery isn't high enough. Recharge the battery or replace with a more fully charged battery. The beeping should have a period of about a second and all of the motors should beep together.
 
-### Error Log:
+## Error Log:
+### Error 1: Castle ESCs not running when throttled on PixRacer. (Eris system)
+- Test 1: Hooked up ESC to a separate receiver and transmitter; powered ESC;
+- Result 1: Motor throttled up normally; Problem must be with PixRacer
+- Test 2:
 
-*This Github page last edited by Connor Novak on 06/19/17.*
+*Connor Novak last edited this Github page on 07/06/17.* <br/>
