@@ -17,7 +17,7 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 - (4x) Gemfan Propeller Set ([reference](https://hobbyking.com/en_us/gemfan-propeller-11x4-5-grey-cw-ccw-2pcs.html))
 - (4x) F450-Quanum MT4108 Adapter Plates ([source](https://cad.onshape.com/documents/e622578cd50d6a69b5fbab91/w/e8e767308907cbb41e21636a/e/12283701840ddc220dd376a6))
 - (16x) 6-32 x 1/2 Socket Head Cap Screw ([reference](http://www.rtlfasteners.com/RC/264.html))
-- (16x) H-series Short Threaded Insert ([reference](http://www.tristar-inserts.com/PDF/Tri-Star-Threaded-Inserts.pdf))
+- (16x) H-series Short 8-32 Threaded Insert ([reference](http://www.tristar-inserts.com/PDF/Tri-Star-Threaded-Inserts.pdf))
 - (1x) Speaker
 - (1x) Reset Button
 
@@ -98,4 +98,4 @@ As part of the Summer '17 SA3 contract with SSCI, the Olin Robotics Lab was task
 
 *This Github Wiki Page Under Construction* <br/>
 *Sophia Nielsen last edited this page on 06/28/17* <br/>
-*Connor Novak last edited this page on 06/28/17*
+*Connor Novak last edited this page on 08/08/17*
