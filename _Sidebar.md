@@ -5,7 +5,7 @@
 - HexH20
 - FlameWHeel ARF F550
 - [FlameWheel ARF F450](https://github.com/olinrobotics/Multirotors/wiki/F450:-Overview)
-- 3DR Solo
+- [3DR Solo](https://github.com/olinrobotics/Multirotors/wiki/SOLO:-Overview)
 - Parrot 2.0
 
 ## Transmitters:
