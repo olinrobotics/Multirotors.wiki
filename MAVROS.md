@@ -6,6 +6,25 @@ In order to fullfill the IMPACT-HCP contract, the team needs the ability to send
 2. Install QGroundControl Linux AppImage from this link: ([link](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html))
 3. Enable Off-board Firmware Control following instructions from this link: ([link](https://dev.px4.io/en/ros/offboard_control.html))
 
+## Command Line Use
+Command line use of mavROS is covered on the ROS wiki page for the mavros package ([reference](http://wiki.ros.org/mavros)). To use the commands, the copter has to be in Guided mode. <br/>
+
+#### Enable Guided Mode: 
+1. Change one controller mode to Guided using QGroundControl or MissionPlanner. When flying lab drones, the allowable mode to replace is Auto
+2. Setup the drone to fly
+3. Activate and arm the drone in Stabilize mode, then Switch to Guided mode and disarm. DO NOT TAKE OFF! <br/> 
+The drone should now listen to commands from the Terminal. <br/>
+
+#### Send Commands From Terminal:
+1. Close out of QGroundControl to release the radio
+2. Start necessary nodes with the `px4.launch` file. <br/>
+`roslaunch mavros px4.launch`
+3. Send an arming command to the drone <br/>
+`rosrun mavros mavsafety arm`
+4. Send a disarming command to the drone <br/>
+`rosrun mavros mavsafety disarm` <br/>
+For a more complete list of possible commands, see part 5 of the mavros wiki page ([reference](http://wiki.ros.org/mavros))
+
 ## Links
 - Ardupilot Guided Mode Overview: ([link](http://ardupilot.org/copter/docs/ac2_guidedmode.html))
 - Ardupilot Guided Mode Copter Commands: ([link](http://ardupilot.org/dev/docs/copter-commands-in-guided-mode.html))
