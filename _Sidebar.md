@@ -1,21 +1,21 @@
 ## Platforms:
-- Iris Quadcopter
-- S900
+- [Iris Quadcopter](https://github.com/olinrobotics/Multirotors/wiki/Iris:-Overview)
+- [S900](https://github.com/olinrobotics/Multirotors/wiki/S900:-Overview)
 - Bullfrog
 - HexH20
 - FlameWHeel ARF F550
-- FlameWheel ARF F450
+- [FlameWheel ARF F450](https://github.com/olinrobotics/Multirotors/wiki/F450:-Overview)
 - 3DR Solo
 - Parrot 2.0
 
 ## Transmitters:
-- DX18
+- [DX18](https://github.com/olinrobotics/Multirotors/wiki/Transmitter:-Spectrum-DX18)
 
 ## Software:
-- Mission Planner
+- [Mission Planner](https://github.com/olinrobotics/Multirotors/wiki/Software:-Mission-Planner)
 - QGroundControl
-- MavROS
-- Code
+- [MavROS](https://github.com/olinrobotics/Multirotors/wiki/Software:-MavROS)
+- [Code](https://github.com/olinrobotics/Multirotors/wiki/Running-Code)
 ## Missions:
 - IMPACT-HCP Contract
 - SA3 Contract
