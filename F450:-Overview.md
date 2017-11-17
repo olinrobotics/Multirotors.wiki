@@ -3,7 +3,7 @@ The Flame Wheel ARF F450 is the build-it-yourself platform used by the lab for m
 
 ### Drones
 - **Collie**: A customized F450 built by Isaac for collecting whale blow. Possibly working?
-- **Unnamed**: A customized F450 being built for SSCI's SA3 contract (see Missions). Unnamed was built during the summer of 2017 as a duplicate of SSCI's then-current F450 platform being used for testing. ([documentation](https://github.com/olinrobotics/Multirotors/wiki/F450:-SA3-Build)) *TODO: insert picture*
+- **Eris**: A customized F450 being built for SSCI's SA3 contract (see Missions). Eris was built during the summer of 2017 as a duplicate of SSCI's then-current F450 platform being used for testing. ([documentation](https://github.com/olinrobotics/Multirotors/wiki/F450:-SA3-Build)) *TODO: insert picture*
 
 ### Documentation
 
@@ -11,4 +11,4 @@ The Flame Wheel ARF F450 is the build-it-yourself platform used by the lab for m
 - **SA3 Build**: Building a backup F450 for SSCI's SA3 contract.
 
 *This Github Wiki Page Under Construction* <br/>
-*Connor Novak last edited on 06/27/17* <br/>
+*Connor Novak last edited on 11/16/17* <br/>
