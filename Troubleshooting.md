@@ -76,4 +76,12 @@ When mavros is running, timing errors are frequently published. ex. `[ WARN] [15
 - **T1:** Googled warning; followed instructions on this Github issue ([link]([ WARN] [1510898466.513492724]: TM: Clock skew detected (-0.059554581 s). Hard syncing clocks.))
 - **R1:** Warnings turned off
 #### Solution: in `px4_config.yaml` file, change value of `conn/timesync_rate` to 0.0 as per the comments
+
+### Error 4:
+When using mavros to dump waypoints from drone into file with cmd `rosrun mavros mavwp dump temp.txt`, receive error `mavwp dump: error: argument file: can't open 'temp.txt': [Errno 13] Permission denied: 'temp.txt'`
+- **T1:** Attempted to locate and turn off any application that could be accessing `temp.txt` ([link](https://stackoverflow.com/questions/23212435/permission-denied-to-write-to-my-temporary-file)).
+- **R1:** Same as Error
+- **T2:** Read about permission error; navigated to main directory with `cd ~`
+- **R2:** Found `temp.txt`
+#### Solution: mavwp dump cmd creates new file in whichever folder you are in, make sure you have perms for that folder. 
 *Connor Novak last edited this Github page on 11/16/17.* <br/>
