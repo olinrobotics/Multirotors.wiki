@@ -71,4 +71,9 @@ Upon running the command `roslaunch mavros px4.launch`, receive the error `ERROR
 - **R18:** It worked
 #### Solution: Determine USB port, pass as argument to `fcu_url`, pass null argument to `gcu_url`
 
+### Error 3:
+When mavros is running, timing errors are frequently published. ex. `[ WARN] [1510898466.513492724]: TM: Clock skew detected (-0.059554581 s). Hard syncing clocks.`
+- **T1:** Googled warning; followed instructions on this Github issue ([link]([ WARN] [1510898466.513492724]: TM: Clock skew detected (-0.059554581 s). Hard syncing clocks.))
+- **R1:** Warnings turned off
+#### Solution: in `px4_config.yaml` file, change value of `conn/timesync_rate` to 0.0 as per the comments
 *Connor Novak last edited this Github page on 11/16/17.* <br/>
