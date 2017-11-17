@@ -34,3 +34,4 @@ For a more complete list of possible commands, see part 5 of the mavros wiki pag
 - MavROS Message & Service List: ([link](http://wiki.ros.org/mavros_msgs))
 - QGroundControl Setup w/ RTK GPS: ([link](https://docs.px4.io/en/advanced_features/rtk-gps.html#supported-rtk-devices))
 - Mavlink/Mavros Github: ([link](https://github.com/mavlink/mavros/tree/master/mavros))
+- Mission Script Creation Example: ([link](http://docs.erlerobotics.com/simulation/vehicles/erle_copter/tutorial_3))
