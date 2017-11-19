@@ -11,9 +11,13 @@ Command line use of mavROS is covered on the ROS wiki page for the mavros packag
 
 #### Enable Guided Mode: 
 1. Change one controller mode to Guided using QGroundControl or MissionPlanner. When flying lab drones, the allowable mode to replace is Auto
-2. Setup the drone to fly
-3. Activate and arm the drone in Stabilize mode, then Switch to Guided mode and disarm. DO NOT TAKE OFF! <br/> 
-The drone should now listen to commands from the Terminal. <br/>
+2. Setup the drone to fly (props, safety check, etc)
+3. Start necessary nodes with the `px4.launch` file. <br/>
+`roslaunch mavros px4.launch`
+4. Check the current flight mode by echoing the State topic. <br/>
+`rostopic echo /mavros/state`
+5. Change the mode to Guided by sending a mode command. <br/>
+`rosrun mavros mavsys mode -c GUIDED`
 
 #### Send Commands From Terminal:
 1. Close out of QGroundControl to release the radio
