@@ -14,17 +14,32 @@ Once you have found a solution, create a solution header and describe the proces
 #### 1. Mission Planner displays huge numbers in Quick View <br/>
 Answer: See this video for explanation and fix: [Mission Planner displays big numbers](https://www.youtube.com/watch?v=J5ClTnggZKk)
 
+
 ## S900 Errors:
 #### 1. The beeping pattern of the flight motors is chaotic.
 Answer: The voltage of the battery isn't high enough. Recharge the battery or replace with a more fully charged battery. The beeping should have a period of about a second and all of the motors should beep together.
 
+
+## MavROS Errors:
+#### 1. When mavros is running, timing errors are frequently published. <br/>
+`[ WARN] [1510898466.513492724]: TM: Clock skew detected (-0.059554581 s). Hard syncing clocks.` <br/>
+**Solution:** in `px4_config.yaml` file, change value of `conn/timesync_rate` to 0.0 ([reference]())
+#### 2. When using mavros to dump waypoints from drone into file with cmd `rosrun mavros mavwp dump temp.txt`, receive error: <br/>
+`mavwp dump: error: argument file: can't open 'temp.txt': [Errno 13] Permission denied: 'temp.txt'` <br/>
+**Solution:** `mavwp dump` creates new file in whichever folder you are in, make sure you are in the original folder and have perms for that folder.
+#### 3. Upon running the command `roslaunch mavros px4.launch`, receive error: <br/>
+ `ERROR: cannot launch node of type [mavros/mavros_node]: can't locate node [mavros_node] in package [mavros]` <br/>
+**Solution:** See Error Log Error 2 below
+
+
 ## Error Log:
-#### Error 1: Castle ESCs not running when throttled on PixRacer. (Eris system)
+#### Error 1: 
+Castle ESCs not running when throttled on PixRacer. (Eris system)
 - Test 1: Hooked up ESC to a separate receiver and transmitter; powered ESC;
 - Result 1: Motor throttled up normally; Problem must be with PixRacer
 - Test 2: Read diydrones forum post ([link](http://diydrones.com/forum/topics/castle-creations-esc-wont-calibrate)) about non-calibrating Castle Creations ESC
 
-### Error 2:
+#### Error 2:
 Upon running the command `roslaunch mavros px4.launch`, receive the error `ERROR: cannot launch node of type [mavros/mavros_node]: can't locate node [mavros_node] in package [mavros]`
 - **T1:** Source devel setup using command `source ~/catkin_ws/devel/setup.bash` ([reference](https://github.com/mavlink/mavros/issues/353))
 - **R1:** Same as Error
@@ -71,17 +86,4 @@ Upon running the command `roslaunch mavros px4.launch`, receive the error `ERROR
 - **R18:** It worked
 #### Solution: Determine USB port, pass as argument to `fcu_url`, pass null argument to `gcu_url`
 
-### Error 3:
-When mavros is running, timing errors are frequently published. ex. `[ WARN] [1510898466.513492724]: TM: Clock skew detected (-0.059554581 s). Hard syncing clocks.`
-- **T1:** Googled warning; followed instructions on this Github issue ([link]([ WARN] [1510898466.513492724]: TM: Clock skew detected (-0.059554581 s). Hard syncing clocks.))
-- **R1:** Warnings turned off
-#### Solution: in `px4_config.yaml` file, change value of `conn/timesync_rate` to 0.0 as per the comments
-
-### Error 4:
-When using mavros to dump waypoints from drone into file with cmd `rosrun mavros mavwp dump temp.txt`, receive error `mavwp dump: error: argument file: can't open 'temp.txt': [Errno 13] Permission denied: 'temp.txt'`
-- **T1:** Attempted to locate and turn off any application that could be accessing `temp.txt` ([link](https://stackoverflow.com/questions/23212435/permission-denied-to-write-to-my-temporary-file)).
-- **R1:** Same as Error
-- **T2:** Read about permission error; navigated to main directory with `cd ~`
-- **R2:** Found `temp.txt`
-#### Solution: mavwp dump cmd creates new file in whichever folder you are in, make sure you have perms for that folder. 
-*Connor Novak last edited this Github page on 11/16/17.* <br/>
+*Connor Novak last edited this Github page on 11/19/17.* <br/>
