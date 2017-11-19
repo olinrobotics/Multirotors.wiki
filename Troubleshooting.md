@@ -23,7 +23,7 @@ Answer: The voltage of the battery isn't high enough. Recharge the battery or re
 ## MavROS Errors:
 #### 1. When mavros is running, timing errors are frequently published. <br/>
 `[ WARN] [1510898466.513492724]: TM: Clock skew detected (-0.059554581 s). Hard syncing clocks.` <br/>
-**Solution:** in `px4_config.yaml` file, change value of `conn/timesync_rate` to 0.0 ([reference]())
+**Solution:** in `px4_config.yaml` file, change value of `conn/timesync_rate` to 0.0 ([reference](https://github.com/mavlink/mavros/issues/267))
 #### 2. When using mavros to dump waypoints from drone into file with cmd `rosrun mavros mavwp dump temp.txt`, receive error: <br/>
 `mavwp dump: error: argument file: can't open 'temp.txt': [Errno 13] Permission denied: 'temp.txt'` <br/>
 **Solution:** `mavwp dump` creates new file in whichever folder you are in, make sure you are in the original folder and have perms for that folder.
