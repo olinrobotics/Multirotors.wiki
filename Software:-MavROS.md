@@ -1,10 +1,12 @@
 ## Overview
 In order to fullfill the IMPACT-HCP contract, the team needs the ability to send GPS waypoints to quadcopters over telemetry link so as to be able to fly to a location, randevous with Kubo for package drop, and fly back to land.
 
-## Installation
+## Installation & Setup
 1. Install MavROS package following instructions from this link: ([link](https://dev.px4.io/en/ros/mavros_installation.html))
 2. Install QGroundControl Linux AppImage from this link: ([link](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html))
 3. Enable Off-board Firmware Control following instructions from this link: ([link](https://dev.px4.io/en/ros/offboard_control.html))
+4. In `/opt/ros/kinetic/share/mavros/launch` open `node.launch` and verify the radio baud rate is set to `57600`
+
 
 ## Command Line Use
 Command line use of mavROS is covered on the ROS wiki page for the mavros package ([reference](http://wiki.ros.org/mavros)). To use the commands, the copter has to be in Guided mode. <br/>
